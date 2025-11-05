@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "passenger@example.com",
+      "password": "password123",
+      "name": "John Passenger",
+      "role": "passenger",
+      "phone": "1234567890",
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    },
+    {
+      "id": "user-2",
+      "email": "driver@example.com",
+      "password": "password123",
+      "name": "Mike Driver",
+      "role": "driver",
+      "licenseNumber": "DL123456",
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    },
+    {
+      "id": "user-3",
+      "email": "admin@example.com",
+      "password": "password123",
+      "name": "Admin User",
+      "role": "admin",
+      "employeeId": "EMP001",
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    }
+  ],
+  "buses": [
+    {
+      "id": "bus-1",
+      "busNumber": "BUS-001",
+      "capacity": 50,
+      "model": "Volvo B11R",
+      "registrationNumber": "MH-01-AB-1234",
+      "status": "active",
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    },
+    {
+      "id": "bus-2",
+      "busNumber": "BUS-002",
+      "capacity": 45,
+      "model": "Scania K360",
+      "registrationNumber": "MH-01-AB-1235",
+      "status": "active",
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-1",
+      "name": "Mumbai to Pune",
+      "startCity": "Mumbai",
+      "endCity": "Pune",
+      "distance": 150,
+      "stops": [
+        "Mumbai Central",
+        "Lonavala",
+        "Pune Station"
+      ],
+      "estimatedDuration": 240,
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    },
+    {
+      "id": "route-2",
+      "name": "Mumbai to Bangalore",
+      "startCity": "Mumbai",
+      "endCity": "Bangalore",
+      "distance": 850,
+      "stops": [
+        "Mumbai Central",
+        "Aurangabad",
+        "Hyderabad",
+        "Bangalore"
+      ],
+      "estimatedDuration": 1440,
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "schedule-1",
+      "busId": "bus-1",
+      "routeId": "route-1",
+      "departureTime": "08:00",
+      "arrivalTime": "12:00",
+      "date": "2025-11-05",
+      "fare": 500,
+      "availableSeats": 50,
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    },
+    {
+      "id": "schedule-2",
+      "busId": "bus-2",
+      "routeId": "route-2",
+      "departureTime": "18:00",
+      "arrivalTime": "18:00",
+      "date": "2025-11-05",
+      "fare": 2500,
+      "availableSeats": 45,
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    }
+  ],
+  "bookings": [],
+  "drivers": [
+    {
+      "id": "driver-1",
+      "userId": "user-2",
+      "name": "Mike Driver",
+      "licenseNumber": "DL123456",
+      "phone": "9876543210",
+      "status": "active",
+      "createdAt": "2025-11-05T09:31:44.044Z"
+    }
+  ],
+  "maintenance": [],
+  "qrPasses": []
+}
